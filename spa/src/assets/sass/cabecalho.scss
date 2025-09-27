@@ -1,0 +1,56 @@
+@use 'variaveis';
+
+header.cabecalho {
+    width: 100%;
+    height: variaveis.$altura-cabecalho;
+    background-color: variaveis.$cor-bg-clara;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 30px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+header.cabecalho input {
+    flex-grow: 10;
+    margin-right: 15px;
+    border-radius: 7px;
+    border: 1px solid #CCC;
+    padding: 8px;
+    font-size: 18px;
+    outline: none;
+}
+
+header.cabecalho .usuario {
+    display: flex;
+    align-items: center;
+}
+
+header.cabecalho .usuario img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+header.cabecalho .usuario span {
+    font-size: 1.1rem;
+    color: variaveis.$cor-cinza-escuro;
+}
+
+@media(max-width: variaveis.$largura-sm-max) {
+    header.cabecalho {
+        padding: 0 10px;
+        justify-content: flex-end;
+    }
+
+    header.cabecalho input {
+        display: none;
+    }
+}
+
+@media(max-width: variaveis.$largura-xs-max) {
+    header.cabecalho {
+        justify-content: center;
+    }
+}
